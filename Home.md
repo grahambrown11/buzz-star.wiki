@@ -2,10 +2,10 @@ A WebRTC Phone for making calls from Google Chromeâ„¢, Chromium and Chromebookâ„
 
 [![Get](https://developer.chrome.com/webstore/images/ChromeWebStore_Badge_v2_206x58.png)](https://chrome.google.com/webstore/detail/buzz-for-google-chrome/hkpciegbnpmpbpodnloafnoinjpbmakp?hl=en-GB)
 
-![Buzz* Image](https://user-images.githubusercontent.com/771817/98360260-29ff8f80-2032-11eb-8cfb-d198e253b5a6.jpg)
+![Buzz* Image](https://user-images.githubusercontent.com/771817/99971762-4f1c2e00-2da6-11eb-94a9-0325f191ab7e.png)
 
 ### Settings:
-![Buzz* Settings Image](https://user-images.githubusercontent.com/771817/98360791-27516a00-2033-11eb-986f-fed3d49eccab.png)
+![Buzz* Settings Image](https://user-images.githubusercontent.com/771817/99971820-62c79480-2da6-11eb-8c75-ee6d9787b06b.png)
 
 * **Server Host** - Domain Name or IP of Asterisk
 * **Server Port** - (Optional) WebSocket Port (8089 is the Asterisk default)
