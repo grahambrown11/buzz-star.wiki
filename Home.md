@@ -2,10 +2,10 @@ A WebRTC Phone for making calls from Google Chromeâ„¢, Chromium and Chromebookâ„
 
 [![Get](https://raw.githubusercontent.com/grahambrown11/buzz-star/master/chrome_web_store.png)](https://chrome.google.com/webstore/detail/buzz-for-google-chrome/hkpciegbnpmpbpodnloafnoinjpbmakp?hl=en-GB)
 
-![Buzz* Image](https://user-images.githubusercontent.com/771817/99971762-4f1c2e00-2da6-11eb-94a9-0325f191ab7e.png)
+<img src="https://github.com/grahambrown11/buzz-star/raw/master/wiki/Buzz.png" alt="Buzz* Image" width="600">
 
 ### Settings:
-![Buzz* Settings Image](https://user-images.githubusercontent.com/771817/104377244-dc6e3a00-552e-11eb-89f8-6757efa3eb80.png)
+<img src="https://github.com/grahambrown11/buzz-star/raw/master/wiki/Settings.png" alt="Buzz* Image" width="600">
 
 * **Server Host** - Domain Name or IP of Asterisk
 * **Server Port** - (Optional) WebSocket Port (8089 is the Asterisk default)
@@ -18,6 +18,7 @@ A WebRTC Phone for making calls from Google Chromeâ„¢, Chromium and Chromebookâ„
 * **Handle Tel Links** - When enabled links on webpages containing the 'tel:' prefix will populate the number in Buzz*
 * **Media Input** - (Optional) Which microphone to use (will use the computer default when "Default")
 * **Media Output** - (Optional) Which speaker to use for calls (will use the computer default when "Default")
+* **Ring Tone** - The ringtone sound (to hear the option use the _Test_ button on the _Ring Output_)
 * **Ring Output** - (Optional) Which speaker to use for incoming call ringtone (will use the computer default when "Default")
 
 ### Asterisk Notes
