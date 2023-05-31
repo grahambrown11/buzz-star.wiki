@@ -15,6 +15,7 @@ An example of how use the API can be found in the [api-examples folder](https://
 | login() | Only applicable when `Auto Login` setting is not checked/on this will login/connect to the SIP Servers |
 | dial(phoneNumber) | Calls to the provided `phoneNumber` |
 | answer() | In response to the `incoming-call` event you can answer the call |
+| hangup() | End the call |
 | sendSettings(settings) | In reply to the `get-settings` event to supply the SIP Server settings. See the [settings format](#settings-format) bellow. |
 
 
@@ -24,23 +25,35 @@ All events have an `action` property to determine what type of event it is and m
 
 | Event | Detail |
 | :-- | :-- |
-| _{<br/>&nbsp;&nbsp;action: 'pong'<br/>}_ | When the `ping` action is sent Buzz* sends this `pong` action |
-| _{<br/>&nbsp;&nbsp;action: 'error', <br/>&nbsp;&nbsp;error: 'The Error...'<br/>}_ | When there is an error performing an action, the `error` property contains the error |
-| _{<br/>&nbsp;&nbsp;action:&nbsp;&nbsp;'incoming&#8209;call', <br/>&nbsp;&nbsp;cli: '123...'<br/>}_ | When there is new incoming call the Caller Line Identity/Callers Number is supplied in the `cli` property |
+| _{<br/>&nbsp;&nbsp;action: 'pong', <br/>&nbsp;&nbsp;version: '...'<br/>}_ | When the `ping` action is sent Buzz* sends this `pong` action, with its `version` |
+| _{<br/>&nbsp;&nbsp;action: 'error', <br/>&nbsp;&nbsp;error: '...'<br/>}_ | When there is an error performing an action, the `error` property contains the error |
+| _{<br/>&nbsp;&nbsp;action:&nbsp;&nbsp;'incoming&#8209;call', <br/>&nbsp;&nbsp;cli: '...'<br/>}_ | When there is new incoming call the Caller Line Identity/Callers Number is supplied in the `cli` property |
 | _{<br/>&nbsp;&nbsp;action: 'get-settings'<br/>}_ | Form the Buzz* settings a `Load from API` button will appear and this event is sent to request the settings, see `sendSettings` API function above |
 
 ## Settings Format
+
+| Property | Detail |
+| :-- | :-- |
+| _{<br/>&nbsp;&nbsp;sip_1: {...},<br/>&nbsp;&nbsp;sip_2: {...}<br/>}_ | `sip_2` is optional, each server must contain the properties below |
+| `host` | the server IP or DNS name |
+| `port` | the server port, optional (defaults to 8089) |
+| `path` | the path, optional (defaults to /ws) |
+| `extension` | the extension |
+| `password` | the password for the extension |
+| `ice` | the STUN/TURN servers for ICE negotiation, optional |
+
+Example:
 ```
 {
   "sip_1": {
-    "host": "",
-    "extension": "",
-    "password": ""
+    "host": "server1",
+    "extension": "101",
+    "password": "abc",
   },
   "sip_2": {
-    "host": "",
-    "extension": "",
-    "password": ""
+    "host": "server2",
+    "extension": "102",
+    "password": "abc"
   }
 }
 ```
