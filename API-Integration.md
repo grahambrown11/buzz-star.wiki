@@ -29,7 +29,9 @@ All events have an `action` property to determine what type of event it is and m
 | _{<br/>&nbsp;&nbsp;action: 'error', <br/>&nbsp;&nbsp;error: '...'<br/>}_ | When there is an error performing an action, the `error` property contains the error |
 | _{<br/>&nbsp;&nbsp;action:&nbsp;&nbsp;'incoming&#8209;call', <br/>&nbsp;&nbsp;cli: '...'<br/>}_ | When there is new incoming call the Caller Line Identity/Callers Number is supplied in the `cli` property |
 | _{<br/>&nbsp;&nbsp;action: 'get-settings'<br/>}_ | Form the Buzz* settings a `Load from API` button will appear and this event is sent to request the settings, see `sendSettings` API function above |
-| _{<br/>&nbsp;&nbsp;action: 'disconnected'<br/>}_ | If the Buzz* extension is disabled or reloaded it gets disconnected |
+| _{<br/>&nbsp;&nbsp;action: 'disconnected'<br/>}_ | If the Buzz* extension is disabled or reloaded it gets disconnected (introduced in 2.0.0) |
+| _{<br/>&nbsp;&nbsp;action: 'call&#8209;started', <br/>&nbsp;&nbsp;cli: '...'<br/>}_ | When a call is started (introduced in 2.0.0) |
+| _{<br/>&nbsp;&nbsp;action: 'call&#8209;ended'<br/>}_ | When a call is ended (introduced in 2.0.0) |
 
 ## Settings Format
 
