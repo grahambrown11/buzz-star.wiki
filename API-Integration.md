@@ -15,7 +15,7 @@ An example of how use the API can be found in the [api-examples folder](https://
 | login() | Only applicable when `Auto Login` setting is not checked/on this will login/connect to the SIP Servers |
 | dial(phoneNumber) | Calls to the provided `phoneNumber` |
 | answer() | In response to the `incoming-call` event you can answer the call |
-| hangup() | End the call |
+| hangup() | End the call (introduced in 2.0.0) |
 | sendSettings(settings) | In reply to the `get-settings` event to supply the SIP Server settings. See the [settings format](#settings-format) bellow. |
 
 
